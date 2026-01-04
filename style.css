@@ -1,0 +1,157 @@
+:root {
+    --bg-void: #050505;
+    --accent-core: #ff5f1f; /* Orange électrique ou 'International Orange' */
+    --surface: #111111;
+    --border-thin: rgba(255, 255, 255, 0.08);
+    --text-high: #ffffff;
+    --text-mid: #a0a0a0;
+    --font-mono: 'Fira Code', 'JetBrains Mono', monospace;
+}
+
+body {
+    background: var(--bg-void);
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    color: var(--text-mid);
+    -webkit-font-smoothing: antialiased;
+}
+
+.neural-bg {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    z-index: -1;
+    background: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.03) 1px, transparent 0);
+    background-size: 40px 40px; /* Grille de points minimaliste */
+}
+
+.app-wrapper { padding: 40px; gap: 30px; }
+
+/* Cards sans fioritures */
+.glass-card {
+    background: var(--surface);
+    border: 1px solid var(--border-thin);
+    border-radius: 4px; /* Coins moins arrondis pour un look plus industriel */
+    padding: 30px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+
+/* Logos & Typography */
+.kh-logo { 
+    font-size: 22px; 
+    letter-spacing: 8px; 
+    text-transform: uppercase; 
+    color: var(--text-high);
+    border-left: 3px solid var(--accent-core);
+    padding-left: 15px;
+}
+.kh-logo span { color: var(--accent-core); opacity: 1; }
+.logo-sub { 
+    font-size: 8px; 
+    color: var(--accent-core); 
+    letter-spacing: 3px; 
+    margin-top: 10px;
+    opacity: 0.6;
+}
+
+/* Buttons : Look "Tactique" */
+.btn-neon {
+    background: transparent;
+    border: 1px solid var(--border-thin);
+    color: var(--text-high);
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 2px;
+    padding: 15px;
+}
+
+.btn-neon:hover {
+    border-color: var(--text-high);
+    background: var(--text-high);
+    color: var(--bg-void);
+}
+
+.btn-execute {
+    background: transparent;
+    border: 1px solid var(--accent-core);
+    color: var(--accent-core);
+    padding: 18px 40px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    border-radius: 0px;
+}
+
+.btn-execute:hover {
+    background: var(--accent-core);
+    color: white;
+    box-shadow: 0 0 30px rgba(255, 95, 31, 0.3);
+}
+
+/* Tableaux : Haute Densité */
+.table-scroll { border-radius: 0; border: 1px solid var(--border-thin); }
+table { background: transparent; }
+
+th { 
+    background: #000; 
+    color: var(--text-high); 
+    padding: 20px; 
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 1px solid var(--accent-core);
+}
+
+td { 
+    padding: 15px 20px; 
+    border-bottom: 1px solid var(--border-thin); 
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--text-mid);
+}
+
+tr:hover td { color: var(--accent-core); background: rgba(255,255,255,0.02); }
+
+/* Input fields */
+textarea {
+    background: #000;
+    border: 1px solid var(--border-thin);
+    color: var(--accent-core);
+    font-family: var(--font-mono);
+    padding: 20px;
+    border-radius: 0;
+}
+
+textarea:focus {
+    border-color: var(--accent-core);
+}
+
+/* Schema Nodes */
+.node-title { 
+    color: var(--accent-core); 
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.attr-tag { 
+    font-size: 9px; 
+    background: rgba(255,255,255,0.03);
+    border: 1px solid var(--border-thin);
+    color: var(--text-mid);
+    padding: 5px 12px;
+    margin: 2px;
+}
+
+.attr-tag:hover {
+    border-color: var(--text-high);
+    color: var(--text-high);
+}
+
+/* Error design */
+.error-box { 
+    border: 1px solid #ff0000; 
+    background: transparent;
+    color: #ff0000;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    text-transform: uppercase;
+}
